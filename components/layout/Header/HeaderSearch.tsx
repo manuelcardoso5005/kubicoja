@@ -241,7 +241,7 @@ function FilterPill({ isOpen, onToggle, label, value, icon, children, first }: F
       </button>
 
       {isOpen && (
-        <div className="absolute top-full left-0 mt-2 z-50 min-w-[220px] animate-in fade-in slide-in-from-top-1 duration-150">
+        <div className="absolute top-full left-0 mt-2 z-50 min-w-55 animate-in fade-in slide-in-from-top-1 duration-150">
           {children}
         </div>
       )}
@@ -250,7 +250,7 @@ function FilterPill({ isOpen, onToggle, label, value, icon, children, first }: F
 }
 
 function Divider() {
-  return <div className="w-px self-stretch my-3 bg-gray-200 dark:bg-gray-800 flex-shrink-0" />;
+  return <div className="w-px self-stretch my-3 bg-gray-200 dark:bg-gray-800 shrink-0" />;
 }
 
 function DropdownList({ children }: { children: React.ReactNode }) {
@@ -338,7 +338,7 @@ function SearchIcon() {
 
 function CheckIcon() {
   return (
-    <svg className="w-3.5 h-3.5 text-black dark:text-white flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
+    <svg className="w-3.5 h-3.5 text-black dark:text-white shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}>
       <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
     </svg>
   );
